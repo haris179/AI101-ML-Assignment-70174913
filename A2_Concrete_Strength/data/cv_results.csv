@@ -1,0 +1,11 @@
+features,model,best_params,CV_RMSE_mean,CV_RMSE_std
+base,Linear,{},10.627062212762109,0.4772427267921035
+base,Poly+Ridge,"{'m__alpha': 0.01, 'poly__degree': 3}",6.218715000701673,0.47324793825383216
+base,RandomForest,"{'m__max_depth': 20, 'm__min_samples_leaf': 1, 'm__n_estimators': 300}",5.283803296734907,0.3986057334778566
+base,GradBoost,"{'m__learning_rate': 0.1, 'm__max_depth': 3, 'm__n_estimators': 500}",4.801877818768773,0.4209772179457649
+base,MLP,"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (128, 64)}",5.665507981587302,0.6736663480441711
+engineered,Linear,{},7.059577965092133,0.5274582444839407
+engineered,Poly+Ridge,"{'m__alpha': 0.1, 'poly__degree': 3}",5.072590590823504,0.4882853037375685
+engineered,RandomForest,"{'m__max_depth': None, 'm__min_samples_leaf': 1, 'm__n_estimators': 300}",5.294791362012981,0.30988875807030547
+engineered,GradBoost,"{'m__learning_rate': 0.1, 'm__max_depth': 4, 'm__n_estimators': 500}",4.7698828349988185,0.37645623885055834
+engineered,MLP,"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (128, 64)}",5.137345094682042,0.5207809522817344
