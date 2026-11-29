@@ -1,0 +1,7 @@
+encoder,decoding,BLEU-1,BLEU-2,BLEU-3,BLEU-4,distinct_words,avg_len,unique_captions
+resnet50,greedy,0.5487,0.3745,0.2453,0.1602,223,11.15,638
+resnet50,beam3,0.5718,0.3969,0.2699,0.183,233,11.17,595
+resnet50,beam5,0.5724,0.3961,0.2696,0.1836,229,11.4,563
+effnetb0,greedy,0.5572,0.384,0.2542,0.1671,248,10.99,700
+effnetb0,beam3,0.5864,0.4106,0.2804,0.1886,251,11.3,692
+effnetb0,beam5,0.5855,0.4106,0.2825,0.193,244,11.39,647
